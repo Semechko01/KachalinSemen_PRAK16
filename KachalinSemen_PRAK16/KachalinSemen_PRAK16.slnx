@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Arena/Arena.vcxproj" Id="0f207176-f70d-4d44-aab9-86c44e292931" />
+  <Project Path="KachalinSemen_PRAK16/KachalinSemen_PRAK16.vcxproj" Id="6189f17d-b81c-4823-b40d-55f1b94803bd" />
+</Solution>
